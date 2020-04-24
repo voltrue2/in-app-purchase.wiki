@@ -11,5 +11,5 @@
 * profile
 * progress screen
 3. Check subscriptions
-* restriction on free account
+* restrictions related free account
 * Premium account features
