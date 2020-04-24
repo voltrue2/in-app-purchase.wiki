@@ -5,8 +5,9 @@
 * google
 2. Check zero account sign-up
 * guide
-* stack CRUD
+* stack CRUD && run
 * habits CRUD
+* notifications
 * profile
 * progress screen
 3. Check subscriptions
