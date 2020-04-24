@@ -4,4 +4,11 @@
 * Facebook
 * google
 2. Check zero account sign-up
+* guide
+* stack CRUD
+* habits CRUD
+* profile
+* progress screen
 3. Check subscriptions
+* restriction on free account
+* Premium account features
